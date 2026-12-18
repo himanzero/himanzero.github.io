@@ -1,12 +1,23 @@
 ---
 layout: default
 ---
+{% assign words = content | number_of_words %}
+{% assign read_mins = words | divided_by: 210 %}
+{% if read_mins < 1 %}{% assign read_mins = 1 %}{% endif %}
+
 <article class="post">
   <header class="post-header">
-    <p class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+    <p class="eyebrow">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" | upcase }}</time>
+      <span class="sep">·</span>
+      <span>{{ read_mins }} MIN READ</span>
     </p>
     <h1 class="post-title">{{ page.title }}</h1>
+    <div class="ornament" aria-hidden="true">
+      <span></span>
+      <span class="ornament-mark">✦</span>
+      <span></span>
+    </div>
   </header>
 
   <div class="post-content">
@@ -14,6 +25,19 @@ layout: default
   </div>
 
   <footer class="post-footer">
-    <a class="back-link" href="{{ '/' | relative_url }}">&larr; All writing</a>
+    <nav class="post-pager" aria-label="Essay navigation">
+      <a class="pill-btn pill-ghost" href="{{ '/' | relative_url }}">&larr; All Writing</a>
+      {% if page.previous.url %}
+      <a class="pager-next" href="{{ page.previous.url | relative_url }}">
+        <span class="eyebrow">Previous Essay</span>
+        <span class="pager-title">{{ page.previous.title }}</span>
+      </a>
+      {% elsif page.next.url %}
+      <a class="pager-next" href="{{ page.next.url | relative_url }}">
+        <span class="eyebrow">Next Essay</span>
+        <span class="pager-title">{{ page.next.title }}</span>
+      </a>
+      {% endif %}
+    </nav>
   </footer>
 </article>
