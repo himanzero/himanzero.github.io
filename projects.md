@@ -11,9 +11,8 @@ permalink: /projects/
 
 <div class="project-grid single-col">
   <article class="project-card">
-    <div class="project-visual portrait-frame" style="aspect-ratio: 16 / 9;">
-      <img class="img-day" src="{{ '/assets/img/sleepcontrol-day.jpg' | relative_url }}" alt="SleepControl macOS awake editorial cover" loading="lazy">
-      <img class="img-night" src="{{ '/assets/img/sleepcontrol-night.jpg' | relative_url }}" alt="SleepControl macOS sleeping editorial cover" loading="lazy">
+    <div class="project-visual">
+      <img src="{{ '/assets/img/sleepcontrol-social.jpg' | relative_url }}" alt="SleepControl macOS utility social preview showing Awake cover, diagnostic dashboard, Sleeping cover, and menu bar popover" loading="lazy">
     </div>
     <div class="project-body">
       <div class="project-top">
@@ -52,9 +51,8 @@ permalink: /projects/
   </article>
 
   <article class="project-card">
-    <div class="project-visual" style="aspect-ratio: 16 / 10;">
-      <img class="img-day" src="{{ '/assets/img/droidshadow-day.jpg' | relative_url }}" alt="DroidShadow desktop interface in pearl light theme" loading="lazy">
-      <img class="img-night" src="{{ '/assets/img/droidshadow-night.jpg' | relative_url }}" alt="DroidShadow desktop interface in twilight dark theme" loading="lazy">
+    <div class="project-visual">
+      <img src="{{ '/assets/img/droidshadow-social.jpg' | relative_url }}" alt="DroidShadow encrypted Android-to-PC backup social preview showing desktop Shadow Capsule and Android companion" loading="lazy">
     </div>
     <div class="project-body">
       <div class="project-top">

@@ -529,7 +529,7 @@ a:hover {
 
 .project-visual {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 2 / 1;
   background: var(--surface);
   border-bottom: 1px solid var(--hairline);
   overflow: hidden;
@@ -547,40 +547,8 @@ a:hover {
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.project-visual.portrait-frame {
-  padding: 0.9rem;
-}
-
-.project-visual.portrait-frame img {
-  object-fit: contain;
-  border-radius: 10px;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.16);
-}
-
 .project-card:hover .project-visual img {
   transform: scale(1.025);
-}
-
-/* Automatic Day / Night Dual-Cover Swapping */
-.img-night {
-  display: none !important;
-}
-
-[data-theme="night"] .img-day {
-  display: none !important;
-}
-
-[data-theme="night"] .img-night {
-  display: block !important;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="day"]) .img-day {
-    display: none !important;
-  }
-  :root:not([data-theme="day"]) .img-night {
-    display: block !important;
-  }
 }
 
 .project-body {
