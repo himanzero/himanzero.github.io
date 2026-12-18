@@ -12,7 +12,7 @@ permalink: /projects/
 <div class="project-grid single-col">
   <article class="project-card">
     <div class="project-visual">
-      <img src="{{ '/assets/img/sleepcontrol-social.jpg' | relative_url }}" alt="SleepControl macOS utility social preview showing Awake cover, diagnostic dashboard, Sleeping cover, and menu bar popover" loading="lazy">
+      <img src="{{ '/assets/img/sleepcontrol-social.jpg' | relative_url }}" width="1280" height="640" alt="SleepControl macOS utility social preview showing Awake cover, diagnostic dashboard, Sleeping cover, and menu bar popover" loading="lazy">
     </div>
     <div class="project-body">
       <div class="project-top">
@@ -52,7 +52,7 @@ permalink: /projects/
 
   <article class="project-card">
     <div class="project-visual">
-      <img src="{{ '/assets/img/droidshadow-social.jpg' | relative_url }}" alt="DroidShadow encrypted Android-to-PC backup social preview showing desktop Shadow Capsule and Android companion" loading="lazy">
+      <img src="{{ '/assets/img/droidshadow-social.jpg' | relative_url }}" width="1280" height="640" alt="DroidShadow encrypted Android-to-PC backup social preview showing desktop Shadow Capsule and Android companion" loading="lazy">
     </div>
     <div class="project-body">
       <div class="project-top">
