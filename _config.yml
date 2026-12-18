@@ -1,0 +1,18 @@
+title: Himan Zero
+description: Enterprise risk management leader and AI-native builder. Notes on judgment, risk boundaries, and local-first native tools.
+url: "https://himanzero.github.io"
+baseurl: ""
+lang: en
+
+markdown: kramdown
+permalink: /writing/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: feed.xml
+
+exclude:
+  - README.md
